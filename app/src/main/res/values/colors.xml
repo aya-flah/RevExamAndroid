@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Existing Colors -->
+    <color name="colorPrimary">#00306B</color>
+    <color name="colorPrimaryDark">#012047</color>
+    <color name="colorSecondary">#F80202</color>
+    <color name="colorSecondaryVariant">#c22f32</color>
+    <color name="colorAccent">#e34d50</color>
+    <color name="gris">#757575</color>
+    <color name="red">#d50000</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="orange">#F29911</color>
+    <color name="alwaysWhite">#FFFFFFFF</color>
+
+    <!-- Material3 Required Colors -->
+    <color name="colorOnPrimary">#FFFFFF</color> <!-- Text/icon on primary color -->
+    <color name="colorPrimaryContainer">#4D6B9A</color> <!-- Lighter variant of primary -->
+    <color name="colorOnPrimaryContainer">#001F44</color> <!-- Text/icon on primary container -->
+    <color name="colorOnSecondary">#FFFFFF</color> <!-- Text/icon on secondary -->
+    <color name="colorSecondaryContainer">#FF3333</color> <!-- Lighter variant of secondary -->
+    <color name="colorOnSecondaryContainer">#4D0000</color> <!-- Text/icon on secondary container -->
+    <color name="colorError">#B00020</color> <!-- Error color -->
+    <color name="colorErrorContainer">#FFCDD2</color> --><!-- Lighter error container -->
+    <color name="colorOnError">#FFFFFF</color> <!-- Text/icon on error -->
+    <color name="colorOnErrorContainer">#410002</color> <!-- Text/icon on error container -->
+    <color name="colorSurface">#F5F5F5</color> <!-- Background surface -->
+    <color name="colorOnSurface">#212121</color> <!-- Text/icon on surface -->
+    <color name="colorSurfaceVariant">#E0E0E0</color> <!-- Variant surface -->
+    <color name="colorOnSurfaceVariant">#424242</color> <!-- Text/icon on surface variant -->
+    <color name="colorOutline">#B0BEC5</color> <!-- Outline/border color -->
+    <color name="colorOnSurfaceInverse">#FFFFFF</color> <!-- Inverse text/icon -->
+    <color name="colorSurfaceInverse">#121212</color> <!-- Inverse background -->
+    <color name="colorPrimaryInverse">#A6B5D0</color> <!-- Inverse primary -->
+</resources>

@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">NFL League</string>
+
+    <string name="input_email">Email</string>
+    <string name="input_password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_remember_me">Remember Me</string>
+
+
+    <string name="msg_must_not_be_empty">Must not be empty!</string>
+    <string name="msg_check_your_email">Must be a valid email!</string>
+    <string name="msg_check_your_characters">Must be a at least 4 characters!</string>
+    <string name="msg_error_inputs">You Have some errors in your inputs!</string>
+
+
+    <string name="news1">NFL news roundup: Latest league updates from Tuesday, Oct. 29</string>
+    <string name="newsDesc1">RB Tyrone Tracy Jr. is in the league\'s concussion protocol following Monday\'s loss to the Steelers, per head coach Brian Daboll.</string>
+
+    <string name="news2">Packers: Matt LaFleur ahead of Week 9: Lions arguably the best team in the NFL</string>
+    <string name="newsDesc2">Whether or not Jordan Love suits up for Sunday\'s showdown in Titletown against the Detroit Lions, Packers head coach Matt LaFleur knows he\'ll have his hands full.\nOn Monday, LaFleur called the Lions "arguably the best team in the NFL."</string>
+
+    <string name="news3">Eagles :Nick Sirianni on trade deadline: I love the team we have but always open to improving roster</string>
+    <string name="newsDesc3">The Philadelphia Eagles are no stranger to the mid-season trade acquisition under general manager Howie Roseman.</string>
+
+
+</resources>
